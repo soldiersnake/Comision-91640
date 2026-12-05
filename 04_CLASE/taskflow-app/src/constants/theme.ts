@@ -12,6 +12,8 @@ export const COLORS = {
   muted: '#F3F4F6',
   mutedText: '#4B5563',
   error: '#DC2626',
+  danger: '#FEE2E2',
+  dangerText: '#991B1B',
 };
 
 export const SPACING = { xs: 4, sm: 8, md: 16, lg: 24 };

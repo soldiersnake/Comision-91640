@@ -1,7 +1,5 @@
 import { useState } from 'react';
 import {
-  Alert,
-  KeyboardAvoidingView,
   StyleSheet,
   Text,
   TextInput,
@@ -21,9 +19,13 @@ type Field = 'title' | 'description';
  * Formulario para crear una tarea.
  * - Inputs controlados: el estado es la única fuente de verdad.
  * - Errores visibles recién cuando el campo fue "tocado" (onBlur) o se intentó guardar.
- * - Por ahora la tarea solo se registra en consola (Redux llega en el Módulo 6).
+ * - Al guardar, entrega la tarea al componente padre (HomeScreen), que es quien tiene la lista.
  */
-export function TaskForm() {
+type Props = {
+  onAddTask: (task: Task) => void;
+};
+
+export function TaskForm({ onAddTask }: Props) {
   // Estado local independiente por campo
   const [title, setTitle] = useState('');
   const [description, setDescription] = useState('');
@@ -54,14 +56,15 @@ export function TaskForm() {
     }
 
     const task: Task = {
+      id: Date.now().toString(),
       title: title.trim(),
       description: description.trim(),
       category,
       createdAt: new Date(),
+      completed: false,
     };
 
-    console.log('Tarea creada:', task);
-    Alert.alert('Éxito', 'Tarea capturada localmente');
+    onAddTask(task);
     resetForm();
   };
 
@@ -73,8 +76,7 @@ export function TaskForm() {
   ];
 
   return (
-    <KeyboardAvoidingView behavior="padding" style={styles.container}>
-      <Text style={styles.heading}>Nueva tarea</Text>
+    <View style={styles.container}>
 
       <Text style={styles.label}>Título</Text>
       <TextInput
@@ -133,20 +135,21 @@ export function TaskForm() {
       </View>
 
       <TouchableOpacity style={styles.button} onPress={handleAddTask} activeOpacity={0.7}>
-        <Text style={styles.buttonText}>Guardar tarea</Text>
+        <Text style={styles.buttonText}>Agregar tarea</Text>
       </TouchableOpacity>
-    </KeyboardAvoidingView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
-    padding: SPACING.lg,
-    justifyContent: 'center',
-    backgroundColor: COLORS.background,
+    backgroundColor: COLORS.card,
+    borderRadius: RADIUS.md,
+    padding: SPACING.md,
+    marginBottom: SPACING.md,
+    borderWidth: 1,
+    borderColor: COLORS.border,
   },
-  heading: { fontSize: 28, fontWeight: 'bold', color: COLORS.text, marginBottom: SPACING.sm },
   label: {
     fontSize: 15,
     fontWeight: '600',
@@ -163,7 +166,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: COLORS.text,
   },
-  multiline: { height: 110, textAlignVertical: 'top' },
+  multiline: { height: 80, textAlignVertical: 'top' },
   inputFocused: { borderColor: COLORS.primary },
   inputError: { borderColor: COLORS.error },
   errorText: { color: COLORS.error, fontSize: 13, marginTop: SPACING.xs },
