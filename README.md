@@ -56,6 +56,7 @@ COM-91640/
 ├── 01_CLASE/   # Proyecto integrador TaskFlow (Expo + React Native) código de la clase 1
 ├── 02_CLASE/          # Material y código de la clase 2
 └── 03_CLASE/          # Material y código de la clase 3
+└── 04_CLASE/          # Material y código de la clase 4
 ```
 
 ## 🏁 Entrega final: TaskFlow completo y listo para producción
