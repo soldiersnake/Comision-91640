@@ -55,7 +55,7 @@ COM-91640/
 ├── 02_CLASE/          # Material y código de la clase 2
 └── 03_CLASE/          # Material y código de la clase 3
 └── 04_CLASE/          # Material y código de la clase 4
-└── 04_CLASE/          # Material y código de la clase 5
+└── 05_CLASE/          # Material y código de la clase 5
 ```
 
 ## 🏁 Entrega final: TaskFlow completo y listo para producción
