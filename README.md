@@ -6,7 +6,6 @@
 
 **Mariano Macias** — Profesor
 
-|              |                                                                             |
 | ------------ | --------------------------------------------------------------------------- |
 | 🌐 Portfolio | [marianomaciasgandulfo.com](https://marianomaciasgandulfo.com/)             |
 | 💻 GitHub    | [@soldiersnake](https://github.com/soldiersnake/)                           |
@@ -15,7 +14,6 @@
 
 **Adrian Gonzalez** — Profesor
 
-|           |                                       |
 | --------- | ------------------------------------- |
 | 💻 GitHub | [@Adrgon](https://github.com/Adrgon/) |
 
@@ -25,7 +23,7 @@
 ![Expo](https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-estado_global-764ABC?logo=redux&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-Firestore_+_Auth-FFCA28?logo=firebase&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-JSX-F7DF1E?logo=javascript&logoColor=black)
+![Typescript](https://img.shields.io/badge/TypeScript-TSX-F7DF1E?logo=typescript&logoColor=black)
 
 - **React Native** — framework para apps móviles multiplataforma (iOS + Android)
 - **Expo (SDK 58)** — ecosistema de herramientas para desarrollar, probar y desplegar
@@ -44,7 +42,7 @@
 |   2   | Componentes, estilos y estructura del proyecto | Organización: pantallas, componentes y recursos · Componentes y estilos · Tarjeta de perfil reutilizable con props                                                   | StyleSheet / Flexbox / Props      | 📌 Pre-entrega: pantallas iniciales y tarjeta de perfil |   ✅   |
 |   3   |      Estado local, eventos y formularios       | Estado local y formularios controlados · Profundización en estados · Práctica: formulario de tareas en TaskFlow                                                      | useState / TextInput              | 📌 Pre-entrega: formulario funcional integrado          |   ✅   |
 |   4   |   Listas, renderizado y detalle de elementos   | Fundamentos de listas y detalle · FlatList eficiente y lista interactiva · Profundización teórica                                                                    | FlatList / ScrollViews            | 📌 Pre-entrega: detalle del elemento y estados vacíos   |   ✅   |
-|   5   |           Navegación en React Native           | Configurar React Navigation en Expo · Stack y Bottom Tabs · Arquitectura de navegación profesional                                                                   | React Navigation (Stack + Tabs)   | 📌 Pre-entrega: consolidar la navegación de TaskFlow    |   ⬜   |
+|   5   |           Navegación en React Native           | Configurar React Navigation en Expo · Stack y Bottom Tabs · Arquitectura de navegación profesional                                                                   | React Navigation (Stack + Tabs)   | 📌 Pre-entrega: consolidar la navegación de TaskFlow    |    ✅  |
 |   6   |         Redux Toolkit y estado global          | Store, slices y flujo global · Conexión de componentes y filtros globales · Profundización en Redux                                                                  | Redux Toolkit                     | 📌 Pre-entrega: estado global migrado a Redux           |   ⬜   |
 |   7   |     Firebase, autenticación y persistencia     | Firebase y Firestore en Expo: configuración · Auth: registro, sesión y rutas protegidas                                                                              | Firebase / Firestore / Auth       | 📌 Pre-entrega: autenticación y persistencia            |   ⬜   |
 |   8   |       Proyecto final: TaskFlow completo        | Expo ImagePicker: foto de perfil · Diseño de perfil y avatar · Integración de datos persistidos · Entrega final                                                      | Expo ImagePicker / Firebase / EAS | 🏁 Entrega final: TaskFlow listo para producción        |   ⬜   |
@@ -57,6 +55,7 @@ COM-91640/
 ├── 02_CLASE/          # Material y código de la clase 2
 └── 03_CLASE/          # Material y código de la clase 3
 └── 04_CLASE/          # Material y código de la clase 4
+└── 04_CLASE/          # Material y código de la clase 5
 ```
 
 ## 🏁 Entrega final: TaskFlow completo y listo para producción
